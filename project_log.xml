@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<logs>
+  <log>
+    <author>Herman</author>
+    <message>test message</message>
+    <date>2026-05-19 18:36:02</date>
+  </log>
+  <log>
+    <author>Herman</author>
+    <message>test message 2</message>
+    <date>2026-05-19 18:38:53</date>
+  </log>
+  <log>
+    <author>Система</author>
+    <message>Додано нове завдання: Помилка входу на сайт для admin@test.com</message>
+    <date>2026-06-03 04:11:09</date>
+  </log>
+  <log>
+    <author>Система</author>
+    <message>Змінено статус завдання ID 5 на 'taken'</message>
+    <date>2026-06-03 04:11:17</date>
+  </log>
+  <log>
+    <author>Система</author>
+    <message>Зареєстровано нового користувача: admin@admin</message>
+    <date>2026-06-04 08:26:21</date>
+  </log>
+  <log>
+    <author>Система</author>
+    <message>Користувач admin@admin увійшов у систему</message>
+    <date>2026-06-04 08:26:29</date>
+  </log>
+  <log>
+    <author>Система</author>
+    <message>Додано нове завдання: Помилка входу на сайт для test@test.com</message>
+    <date>2026-06-04 08:47:36</date>
+  </log>
+  <log>
+    <author>Система</author>
+    <message>Змінено статус завдання ID 6 на 'taken'</message>
+    <date>2026-06-04 08:47:48</date>
+  </log>
+  <log>
+    <author>Система</author>
+    <message>Видалено завдання ID 5</message>
+    <date>2026-06-04 08:47:59</date>
+  </log>
+  <log>
+    <author>Система</author>
+    <message>Видалено завдання ID 6</message>
+    <date>2026-06-04 08:48:00</date>
+  </log>
+  <log>
+    <author>Система</author>
+    <message>Користувач admin@admin увійшов у систему</message>
+    <date>2026-06-04 09:08:01</date>
+  </log>
+  <log>
+    <author>Система</author>
+    <message>Користувач admin@admin увійшов у систему</message>
+    <date>2026-06-04 09:11:10</date>
+  </log>
+</logs>
